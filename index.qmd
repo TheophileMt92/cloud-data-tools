@@ -118,14 +118,14 @@ write a report) is the same chain, done by hand on one machine.
   <div class="cmp-row">Academia</div>
   <div class="cmp-c">Files, packages, APIs</div>
   <div class="cmp-c">Folders on a laptop, a shared drive</div>
-  <div class="cmp-c">R / Python scripts, data in memory</div>
+  <div class="cmp-c">Data loaded into memory (R / Python)</div>
   <div class="cmp-c">R / Python models</div>
   <div class="cmp-c">Papers, Quarto reports, Shiny apps</div>
 
   <div class="cmp-row">Industry</div>
   <div class="cmp-c">Same, plus app databases and live event streams</div>
   <div class="cmp-c">Object storage (S3), databases</div>
-  <div class="cmp-c">SQL in a warehouse, Spark, dbt</div>
+  <div class="cmp-c">Queries run where the data lives (SQL, Spark), organised with dbt</div>
   <div class="cmp-c">Same R / Python models (mostly Python), plus experiment tracking (MLflow)</div>
   <div class="cmp-c">Dashboards, reports, prediction APIs</div>
 
