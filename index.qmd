@@ -74,11 +74,20 @@ the rebuild-from-config pipelines become Airflow and dbt.
   </div>
   <div class="arrow">&#8594;</div>
   <div class="stage">
+    <div class="stage-title">Model</div>
+    <div class="box key"><strong>Train &amp; evaluate</strong><br>scikit-learn, R<br>SageMaker, Vertex AI</div>
+    <div class="box key"><strong>MLflow</strong><br><em>track runs, version models</em></div>
+  </div>
+  <div class="arrow">&#8594;</div>
+  <div class="stage">
     <div class="stage-title">Serve</div>
-    <div class="box">Dashboards<br>Shiny, Quarto</div>
-    <div class="box">ML models<br>MLflow</div>
+    <div class="box">Dashboards<br>Shiny</div>
+    <div class="box">Reports<br>Quarto</div>
+    <div class="box">Prediction API<br><em>for other apps</em></div>
   </div>
 </div>
+<div class="bypass">Descriptive dashboards can also read the warehouse directly, skipping the model step</div>
+
 <div class="layer orch"><strong>Airflow</strong>: schedules, runs and monitors every step</div>
 <div class="layer dock"><strong>Docker</strong>: packages each step so it runs the same anywhere</div>
 <div class="layer cloud"><strong>Cloud provider</strong> (AWS, Google Cloud, Azure): rent storage and compute, pay for what you use</div>
@@ -87,7 +96,9 @@ the rebuild-from-config pipelines become Airflow and dbt.
 ::: {.notes}
 Read left to right: data arrives, is kept raw and cheap in object storage,
 is processed by Spark or a warehouse, is cleaned into trusted tables by dbt,
-and ends up in dashboards or models. Airflow runs the whole chain on a
+feeds models, and the model outputs (predictions, forecasts, scores) end up
+in dashboards, reports or an API. Descriptive dashboards can skip the model
+step and read the warehouse directly. Airflow runs the whole chain on a
 schedule; Docker makes each piece reproducible.
 Today's research workflow (Zenodo, laptop or cluster, R, Quarto) is the
 same chain, done by hand on one machine.

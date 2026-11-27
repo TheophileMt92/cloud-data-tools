@@ -61,8 +61,8 @@ $presentation-font-size-root: 30px;
 .stack {
   display: flex;
   align-items: stretch;
-  gap: 0.3em;
-  font-size: 0.74em;
+  gap: 0.25em;
+  font-size: 0.66em;
   margin-top: 0.4em;
 }
 .stage {
@@ -135,4 +135,11 @@ $presentation-font-size-root: 30px;
 }
 .cloud-table td, .cloud-table th {
   padding: 0.3em 0.6em !important;
+}
+.bypass {
+  margin-top: 0.3em;
+  font-size: 0.58em;
+  font-style: italic;
+  color: $ocean-mid;
+  text-align: right;
 }
