@@ -104,6 +104,81 @@ A typical academic workflow (download files, analyse on a laptop or cluster,
 write a report) is the same chain, done by hand on one machine.
 :::
 
+## Academia vs industry: same stages, different tools
+
+```{=html}
+<div class="cmp">
+  <div class="cmp-h"></div>
+  <div class="cmp-h">Sources</div>
+  <div class="cmp-h">Store</div>
+  <div class="cmp-h">Process</div>
+  <div class="cmp-h">Model</div>
+  <div class="cmp-h">Serve</div>
+
+  <div class="cmp-row">Academia</div>
+  <div class="cmp-c">Files, packages, APIs</div>
+  <div class="cmp-c">Folders on a laptop, a shared drive</div>
+  <div class="cmp-c">R / Python scripts, data in memory</div>
+  <div class="cmp-c">R / Python models</div>
+  <div class="cmp-c">Papers, Quarto reports, Shiny apps</div>
+
+  <div class="cmp-row">Industry</div>
+  <div class="cmp-c">Same, plus app databases and live event streams</div>
+  <div class="cmp-c">Object storage (S3), databases</div>
+  <div class="cmp-c">SQL in a warehouse, Spark, dbt</div>
+  <div class="cmp-c">Same libraries, plus experiment tracking (MLflow)</div>
+  <div class="cmp-c">Dashboards, reports, prediction APIs</div>
+
+  <div class="cmp-row"></div>
+  <div class="tag similar">similar</div>
+  <div class="tag different">different</div>
+  <div class="tag different">different</div>
+  <div class="tag same">same</div>
+  <div class="tag similar">similar</div>
+</div>
+
+<div class="cmp2">
+  <div class="cmp-row">Runs</div>
+  <div class="cmp-c">By hand, when the analysis is needed</div>
+  <div class="cmp-c">On a schedule, every day (Airflow)</div>
+  <div class="tag different">different</div>
+  <div class="cmp-row">Environment</div>
+  <div class="cmp-c">Your own machine set-up</div>
+  <div class="cmp-c">Containers, identical everywhere (Docker)</div>
+  <div class="tag different">different</div>
+</div>
+```
+
+::: {.notes}
+The modelling itself barely changes: the same statistics and the same
+libraries. What changes is everything around the model: where data is
+stored, how it is processed, how often the pipeline runs, and the
+environment it runs in. That is exactly what this course covers.
+:::
+
+## What actually changes
+
+```{=html}
+<div class="why-grid">
+  <div class="why"><div class="why-t">Scale</div>
+    <div>Data no longer fits in memory. <span class="arr">&#8594;</span> Query it where it lives: <strong>SQL, warehouse, Spark</strong>.</div></div>
+  <div class="why"><div class="why-t">Sharing</div>
+    <div>Many people need the same numbers. <span class="arr">&#8594;</span> One source of truth: <strong>databases, dbt</strong>.</div></div>
+  <div class="why"><div class="why-t">Repetition</div>
+    <div>The analysis runs every day, not once per paper. <span class="arr">&#8594;</span> <strong>Airflow</strong> schedules and monitors it.</div></div>
+  <div class="why"><div class="why-t">Reproducibility</div>
+    <div>"It works on my machine" is not enough. <span class="arr">&#8594;</span> <strong>Docker</strong> ships the whole environment.</div></div>
+  <div class="why"><div class="why-t">Cost</div>
+    <div>Compute is rented by the second, not free. <span class="arr">&#8594;</span> Efficient queries <strong>save money</strong>.</div></div>
+  <div class="why"><div class="why-t">Accountability</div>
+    <div>Decisions depend on the output daily. <span class="arr">&#8594;</span> <strong>Tests and monitoring</strong>, not only peer review.</div></div>
+</div>
+```
+
+::: {.takeaway}
+Your statistics transfer as they are. The new skills are about **scale, automation and collaboration**.
+:::
+
 ## Cloud providers: same ideas, different names
 
 [The cloud = someone else's computers, rented by the second. Learn the **concepts** once; each provider just renames them.]{.lead}

@@ -143,3 +143,68 @@ $presentation-font-size-root: 30px;
   color: $ocean-mid;
   text-align: right;
 }
+
+/* Academia vs industry comparison */
+.cmp, .cmp2 {
+  display: grid;
+  gap: 0.35em;
+  font-size: 0.72em;
+}
+.cmp  { grid-template-columns: 7.5em repeat(5, 1fr); }
+.cmp2 { grid-template-columns: 7.5em 2fr 2fr 1fr; margin-top: 0.7em; }
+.cmp-h {
+  font-weight: 700;
+  color: $ocean-mid;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+  font-size: 0.9em;
+}
+.cmp-row {
+  font-weight: 700;
+  color: $ocean-deep;
+  align-self: center;
+}
+.cmp-c {
+  background: $sand;
+  border-radius: 6px;
+  padding: 0.4em 0.5em;
+  text-align: center;
+  line-height: 1.25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tag {
+  text-align: center;
+  border-radius: 999px;
+  padding: 0.15em 0.4em;
+  font-weight: 600;
+  font-size: 0.9em;
+  align-self: center;
+}
+.tag.same      { background: #d8f0dc; color: #1e6b33; }
+.tag.similar   { background: #fdf1cf; color: #8a6100; }
+.tag.different { background: #f8dcd8; color: #9b2c1f; }
+
+/* What actually changes */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6em;
+  font-size: 0.76em;
+}
+.why {
+  background: $sand;
+  border-left: 5px solid $ocean-mid;
+  border-radius: 6px;
+  padding: 0.7em 0.8em;
+  line-height: 1.35;
+}
+.why-t {
+  font-weight: 700;
+  color: $ocean-deep;
+  font-size: 1.15em;
+  margin-bottom: 0.2em;
+}
+.arr { color: $ocean-mid; font-weight: 700; }
