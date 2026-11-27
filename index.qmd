@@ -10,8 +10,23 @@ date: last-modified
 :::: {.columns}
 
 ::: {.column width="48%"}
+::: {.card .have}
+[What academic training usually gives you]{.card-title}
+
+- **Statistics and modelling** in R or Python
+- **Data wrangling and visualisation** (tidyverse, pandas, ggplot2)
+- Data **downloaded as files** (CSV, Excel, Zenodo, APIs)
+- Analyses run **on a laptop** or a university cluster
+- Results shared as **papers, reports, notebooks**
+:::
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
 ::: {.card}
-[What tech data roles expect]{.card-title}
+[What tech data roles also expect]{.card-title}
 
 - **SQL** and at least one relational database
 - **One cloud platform**: AWS, Google Cloud or Azure
@@ -22,32 +37,17 @@ date: last-modified
 :::
 :::
 
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%"}
-::: {.card .have}
-[What you already have]{.card-title}
-
-- Statistics and ML in **R and Python** (random forests, RL, density surface models)
-- **Parallel computing** on the ETH Zurich cluster
-- **Large data**: rasters, vessel tracks, radar detections
-- **Pipelines** that rebuild reports and sites from one config
-- **Git, GitHub, CI**, Shiny and Quarto in production
-:::
-:::
-
 ::::
 
 ::: {.takeaway}
-The gap is not analysis. It is **where the data lives** and **how it moves**.
+The gap is rarely the analysis. It is **where the data lives** and **how it moves**.
 :::
 
 ::: {.notes}
 Most of the "cloud" requirement is vocabulary plus a few hands-on reps.
-Each tool in this course maps onto something already done in research:
-the cluster becomes Spark, Zenodo downloads become object storage,
-the rebuild-from-config pipelines become Airflow and dbt.
+Each tool maps onto something already familiar from academic work:
+a university cluster becomes Spark, downloaded files become object storage,
+scripts that rebuild a report become Airflow and dbt pipelines.
 :::
 
 ## The big picture
@@ -100,8 +100,8 @@ feeds models, and the model outputs (predictions, forecasts, scores) end up
 in dashboards, reports or an API. Descriptive dashboards can skip the model
 step and read the warehouse directly. Airflow runs the whole chain on a
 schedule; Docker makes each piece reproducible.
-Today's research workflow (Zenodo, laptop or cluster, R, Quarto) is the
-same chain, done by hand on one machine.
+A typical academic workflow (download files, analyse on a laptop or cluster,
+write a report) is the same chain, done by hand on one machine.
 :::
 
 ## Cloud providers: same ideas, different names
