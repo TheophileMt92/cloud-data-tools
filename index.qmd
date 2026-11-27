@@ -15,8 +15,8 @@ date: last-modified
 
 - **Statistics and modelling** in R or Python
 - **Data wrangling and visualisation** (tidyverse, pandas, ggplot2)
-- Data **downloaded as files** (CSV, Excel, Zenodo, APIs)
-- Analyses run **on a laptop** or a university cluster
+- Data **pulled onto your laptop** from files, packages or APIs
+- Analyses run **locally** or on a university cluster
 - Results shared as **papers, reports, notebooks**
 :::
 :::
