@@ -126,7 +126,7 @@ write a report) is the same chain, done by hand on one machine.
   <div class="cmp-c">Same, plus app databases and live event streams</div>
   <div class="cmp-c">Object storage (S3), databases</div>
   <div class="cmp-c">SQL in a warehouse, Spark, dbt</div>
-  <div class="cmp-c">Same libraries, plus experiment tracking (MLflow)</div>
+  <div class="cmp-c">Same R / Python models (mostly Python), plus experiment tracking (MLflow)</div>
   <div class="cmp-c">Dashboards, reports, prediction APIs</div>
 
   <div class="cmp-row"></div>
