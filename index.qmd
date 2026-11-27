@@ -92,3 +92,35 @@ schedule; Docker makes each piece reproducible.
 Today's research workflow (Zenodo, laptop or cluster, R, Quarto) is the
 same chain, done by hand on one machine.
 :::
+
+## Cloud providers: same ideas, different names
+
+[The cloud = someone else's computers, rented by the second. Learn the **concepts** once; each provider just renames them.]{.lead}
+
+::: {.cloud-table}
+
+| What you need             | AWS                | Google Cloud           | Microsoft Azure               |
+|---------------------------|--------------------|------------------------|-------------------------------|
+| Store files (data lake)   | **S3**             | **Cloud Storage**      | Blob Storage / ADLS           |
+| Rent a machine            | EC2                | Compute Engine         | Virtual Machines              |
+| Managed PostgreSQL        | RDS, Aurora        | Cloud SQL, AlloyDB     | Database for PostgreSQL       |
+| Data warehouse            | Redshift, Athena   | **BigQuery**           | Fabric (Synapse)              |
+| Managed Spark             | EMR, Glue          | Dataproc               | Fabric, Azure Databricks      |
+| Managed Airflow           | MWAA               | Cloud Composer         | Data Factory                  |
+| ML platform               | SageMaker          | Vertex AI              | Azure Machine Learning        |
+| Run code without a server | Lambda             | Cloud Run functions    | Functions                     |
+
+:::
+
+::: {.small}
+**AWS** is the largest provider; **Google Cloud** has a free BigQuery sandbox (no credit card); **Azure** dominates in Microsoft-heavy companies. Databricks and Snowflake run on all three.
+:::
+
+::: {.notes}
+Which one to learn? Concepts transfer, so depth in one beats a tour of three.
+In this course: AWS for storage and compute (biggest market share), and
+BigQuery for the warehouse (free sandbox, and Global Fishing Watch
+publishes its data there).
+Market context (Synergy Research, Q3 2026): Amazon leads with about 26%
+of cloud infrastructure spending, followed by Microsoft and Google.
+:::

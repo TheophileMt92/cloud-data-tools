@@ -111,3 +111,28 @@ $presentation-font-size-root: 30px;
 .layer.dock  { background: #d9ecef; color: $ocean-deep; }
 .layer.cloud { background: $ocean-deep; color: #ffffff; }
 .layer.cloud strong { color: #ffffff; }
+
+/* Cloud providers slide */
+.lead {
+  display: block;
+  font-size: 0.8em;
+  margin-bottom: 0.4em;
+}
+.cloud-table table {
+  font-size: 0.68em;
+  width: 100%;
+}
+.cloud-table th {
+  background: $ocean-deep;
+  color: #ffffff;
+}
+.cloud-table td:first-child {
+  font-weight: 600;
+  color: $ocean-deep;
+}
+.cloud-table tbody tr:nth-child(odd) {
+  background: $sand;
+}
+.cloud-table td, .cloud-table th {
+  padding: 0.3em 0.6em !important;
+}
