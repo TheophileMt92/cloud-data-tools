@@ -1,0 +1,94 @@
+---
+title: "Cloud & data tools for data scientists"
+subtitle: "Part 1: the landscape"
+author: "Théophile Mouton"
+date: last-modified
+---
+
+## Why this matters
+
+:::: {.columns}
+
+::: {.column width="48%"}
+::: {.card}
+[What tech data roles expect]{.card-title}
+
+- **SQL** and at least one relational database
+- **One cloud platform**: AWS, Google Cloud or Azure
+- **Big data compute**: Spark, Databricks
+- **Containers**: Docker
+- **Pipelines**: Airflow, dbt
+- **Getting models into production**: MLflow, SageMaker, Vertex AI
+:::
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="48%"}
+::: {.card .have}
+[What you already have]{.card-title}
+
+- Statistics and ML in **R and Python** (random forests, RL, density surface models)
+- **Parallel computing** on the ETH Zurich cluster
+- **Large data**: rasters, vessel tracks, radar detections
+- **Pipelines** that rebuild reports and sites from one config
+- **Git, GitHub, CI**, Shiny and Quarto in production
+:::
+:::
+
+::::
+
+::: {.takeaway}
+The gap is not analysis. It is **where the data lives** and **how it moves**.
+:::
+
+::: {.notes}
+Most of the "cloud" requirement is vocabulary plus a few hands-on reps.
+Each tool in this course maps onto something already done in research:
+the cluster becomes Spark, Zenodo downloads become object storage,
+the rebuild-from-config pipelines become Airflow and dbt.
+:::
+
+## The big picture
+
+```{=html}
+<div class="stack">
+  <div class="stage">
+    <div class="stage-title">Sources</div>
+    <div class="box">APIs<br>GFW, OBIS</div>
+    <div class="box">Files<br>Zenodo, CSV</div>
+    <div class="box">App databases<br>PostgreSQL</div>
+  </div>
+  <div class="arrow">&#8594;</div>
+  <div class="stage">
+    <div class="stage-title">Store raw</div>
+    <div class="box key"><strong>Object storage</strong><br>S3, GCS<br><em>the data lake</em></div>
+  </div>
+  <div class="arrow">&#8594;</div>
+  <div class="stage">
+    <div class="stage-title">Process</div>
+    <div class="box key"><strong>Spark / Databricks</strong><br><em>big batch jobs</em></div>
+    <div class="box key"><strong>Warehouse</strong><br>BigQuery, Snowflake<br><em>SQL at scale</em></div>
+    <div class="box key"><strong>dbt</strong><br><em>tested SQL models</em></div>
+  </div>
+  <div class="arrow">&#8594;</div>
+  <div class="stage">
+    <div class="stage-title">Serve</div>
+    <div class="box">Dashboards<br>Shiny, Quarto</div>
+    <div class="box">ML models<br>MLflow</div>
+  </div>
+</div>
+<div class="layer orch"><strong>Airflow</strong>: schedules, runs and monitors every step</div>
+<div class="layer dock"><strong>Docker</strong>: packages each step so it runs the same anywhere</div>
+<div class="layer cloud"><strong>Cloud provider</strong> (AWS, Google Cloud, Azure): rent storage and compute, pay for what you use</div>
+```
+
+::: {.notes}
+Read left to right: data arrives, is kept raw and cheap in object storage,
+is processed by Spark or a warehouse, is cleaned into trusted tables by dbt,
+and ends up in dashboards or models. Airflow runs the whole chain on a
+schedule; Docker makes each piece reproducible.
+Today's research workflow (Zenodo, laptop or cluster, R, Quarto) is the
+same chain, done by hand on one machine.
+:::

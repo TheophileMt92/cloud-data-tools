@@ -1,0 +1,17 @@
+project:
+  type: default
+  output-dir: _site
+  render:
+    - index.qmd
+
+format:
+  revealjs:
+    theme: [default, theme/ocean.scss]
+    slide-number: true
+    hash: true
+    transition: fade
+    width: 1280
+    height: 720
+    footer: "Cloud & data tools for data scientists · Théophile Mouton"
+    mermaid:
+      theme: neutral

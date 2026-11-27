@@ -1,0 +1,113 @@
+/*-- scss:defaults --*/
+$ocean-deep: #0b3954;
+$ocean-mid: #087e8b;
+$ocean-light: #bfe3e8;
+$sand: #f4f1ea;
+
+$body-bg: #ffffff;
+$body-color: #1f2d3d;
+$link-color: $ocean-mid;
+$presentation-heading-color: $ocean-deep;
+$presentation-heading-font-weight: 600;
+$presentation-font-size-root: 30px;
+
+/*-- scss:rules --*/
+.reveal h2 {
+  border-bottom: 3px solid $ocean-light;
+  padding-bottom: 0.2em;
+}
+
+.reveal .slide-number,
+.reveal .footer {
+  color: $ocean-mid;
+}
+
+.card {
+  background: $sand;
+  border-left: 6px solid $ocean-mid;
+  border-radius: 6px;
+  padding: 0.6em 0.9em;
+  font-size: 0.8em;
+  height: 100%;
+}
+
+.card.have {
+  border-left-color: $ocean-deep;
+}
+
+.card-title {
+  display: block;
+  font-weight: 700;
+  font-size: 1.15em;
+  color: $ocean-deep;
+  margin-bottom: 0.3em;
+}
+
+.takeaway {
+  margin-top: 0.8em;
+  padding: 0.4em 0.8em;
+  background: $ocean-deep;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 0.85em;
+  text-align: center;
+}
+
+.small {
+  font-size: 0.7em;
+}
+
+/* Big picture diagram */
+.stack {
+  display: flex;
+  align-items: stretch;
+  gap: 0.3em;
+  font-size: 0.74em;
+  margin-top: 0.4em;
+}
+.stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  background: $sand;
+  border-radius: 8px;
+  padding: 0.5em;
+}
+.stage-title {
+  font-weight: 700;
+  color: $ocean-mid;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.85em;
+  text-align: center;
+}
+.box {
+  display: block;
+  background: #ffffff;
+  border: 1px solid $ocean-light;
+  border-radius: 6px;
+  padding: 0.35em 0.5em;
+  text-align: center;
+  line-height: 1.25;
+}
+.box.key {
+  border: 2px solid $ocean-mid;
+}
+.arrow {
+  align-self: center;
+  color: $ocean-mid;
+  font-size: 1.6em;
+  font-weight: 700;
+}
+.layer {
+  margin-top: 0.3em;
+  padding: 0.3em 0.8em;
+  border-radius: 6px;
+  font-size: 0.7em;
+  text-align: center;
+}
+.layer.orch  { background: $ocean-light; color: $ocean-deep; }
+.layer.dock  { background: #d9ecef; color: $ocean-deep; }
+.layer.cloud { background: $ocean-deep; color: #ffffff; }
+.layer.cloud strong { color: #ffffff; }
